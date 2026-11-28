@@ -100,6 +100,8 @@ header{background:rgba(235,222,208,.94)}
 .h-cta{display:flex;gap:1.2cqw;justify-content:center;margin-top:1.6cqw}
 .h-cta .btn{min-height:max(40px,3.4cqw);padding:0 2.2cqw;font-size:max(11px,1.05cqw)}
 .h-cta .btn.line{background:rgba(250,246,239,.55)}
+.h-ceo{position:absolute;left:1.6%;bottom:3.4%;z-index:1;font:500 max(11px,1.05cqw)/1 Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#1b1713;text-decoration:none;padding:10px 0;border-bottom:1px solid #1b1713}
+.h-ceo:hover{color:var(--champ);border-color:var(--champ)}
 .ceo-band{padding:clamp(28px,4vw,48px) max(5vw,20px) 0}
 .ceo-band .ceo-note{margin-top:0}
 @media(max-width:860px){
@@ -110,6 +112,7 @@ header{background:rgba(235,222,208,.94)}
   .h-img{position:static;order:2;aspect-ratio:4/3;height:auto;object-position:42% 50%}
   .h-labels{position:static;order:3;width:auto;justify-content:center;gap:22px;padding:16px 20px 0}
   .h-labels span{width:auto;font-size:15px;gap:7px}.h-labels .dot{width:11px;height:11px}
+  .h-ceo{display:none}
   .h-copy{order:4;padding-top:14px;padding-bottom:8px}
   .h-shades{font-size:28px}.h-tag{font-size:18px;margin-top:6px}
   .h-cta{flex-direction:column;gap:10px;margin-top:20px}.h-cta .btn{min-height:50px;font-size:13px;padding:0 20px}
@@ -341,8 +344,9 @@ footer a:hover{color:#ece5d9}
       <p class="h-tag">For lips that behave badly.</p>
       <div class="h-cta"><a class="btn" href="#collection">Discover the shades</a><a class="btn line" href="#list">Join the list</a></div>
     </div>
+    <a class="h-ceo" href="#ceo">Meet the CEO</a>
   </section>
-  <section class="ceo-band">
+  <section class="ceo-band" id="ceo">
     <div class="ceo-note"><p class="label">Meet the CEO</p><p>Poised. Slightly judgmental. Never wrong. Bitchin’ Law was created for those who refuse to settle: a plush, high-shine peptide lip treatment that works as hard as you do.</p></div>
   </section>
 
