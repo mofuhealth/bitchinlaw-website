@@ -356,7 +356,7 @@ footer a:hover{color:#ece5d9}
 
   <section class="band" id="case">
     <div class="wrap case-grid">
-      <img class="reveal" src="img/case_box_v3.jpg" alt="Open Bitchin' Law Exhibit A. B. C. box with Clear, Rose and Plum glosses and the Legal Aid card on a marble counter" width="1056" height="1087" loading="lazy">
+      <img class="reveal" src="img/case_box_v4.jpg" alt="Open Bitchin' Law Exhibit A. B. C. box with Clear, Rose and Plum glosses and the Legal Aid card on a marble counter" width="1056" height="1087" loading="lazy">
       <div class="reveal">
         <p class="label">The Full Case</p>
         <h2>Exhibit A. B. C.</h2>
@@ -444,11 +444,11 @@ footer a:hover{color:#ece5d9}
   const WAITLIST_ENDPOINT = 'https://formsubmit.co/ajax/mia@bitchinlaw.com';
 
   const SHADES=[
-    {id:'c',name:'Clear',ex:'Exhibit C · Main Character',desc:'Icy crystal with a blue-pearl shift that neutralises warmth and brightens your smile.',img:'img/tube_clear_v3.jpg',dot:'radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)',tint:'#dfe9f5',alpha:.18,pearl:'#cfe0ff',deep:false},
-    {id:'a',name:'Rose',ex:'Exhibit A · Soft Launch',desc:'The discovery phase. A soft, shimmering rose. Approachable, impossible to ignore.',img:'img/tube_pink_v3.jpg',dot:'radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)',tint:'#c66f7a',alpha:.72,pearl:'#ffd9df',deep:false},
-    {id:'b',name:'Plum',ex:'Exhibit B · Closing Argument',desc:'A deep, convincing plum that settles every debate.',img:'img/tube_berry_v3.jpg',dot:'radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)',tint:'#6e1d36',alpha:.86,pearl:'#e7a3bb',deep:true}
+    {id:'c',name:'Clear',ex:'Exhibit C · Main Character',desc:'Icy crystal with a blue-pearl shift that neutralises warmth and brightens your smile.',img:'img/tube_clear_v4.jpg',dot:'radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)',tint:'#dfe9f5',alpha:.18,pearl:'#cfe0ff',deep:false},
+    {id:'a',name:'Rose',ex:'Exhibit A · Soft Launch',desc:'The discovery phase. A soft, shimmering rose. Approachable, impossible to ignore.',img:'img/tube_pink_v4.jpg',dot:'radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)',tint:'#c66f7a',alpha:.72,pearl:'#ffd9df',deep:false},
+    {id:'b',name:'Plum',ex:'Exhibit B · Closing Argument',desc:'A deep, convincing plum that settles every debate.',img:'img/tube_berry_v4.jpg',dot:'radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)',tint:'#6e1d36',alpha:.86,pearl:'#e7a3bb',deep:true}
   ];
-  const BOX={id:'box',name:'Exhibit A. B. C.',ex:'The Full Case',img:'img/case_box_v3.jpg'};
+  const BOX={id:'box',name:'Exhibit A. B. C.',ex:'The Full Case',img:'img/case_box_v4.jpg'};
   const TONES=[
     {id:'fair',name:'Fair',skin:'#f0d2c0',lip:'#d48f87',line:'#b8706a'},
     {id:'medium',name:'Medium',skin:'#c99172',lip:'#a5615a',line:'#7f453f'},
@@ -466,7 +466,7 @@ footer a:hover{color:#ece5d9}
       <div class="foot"><span class="soon">Coming soon</span><button class="tlink" type="button" data-notify="${s.id}">Notify me</button></div>
     </div></article>`).join('');
 
-  $('trio').innerHTML=SHADES.slice().sort((x,y)=>'bac'.indexOf(x.id)-'bac'.indexOf(y.id)).map(s=>`<figure><img src="img/trio_${({c:'clear',a:'pink',b:'berry'})[s.id]}_v3.jpg" alt="${esc(s.name)} gloss"><figcaption><span class="dot" style="background:${s.dot}"></span>${esc(s.name)}</figcaption></figure>`).join('');
+  $('trio').innerHTML=SHADES.slice().sort((x,y)=>'bac'.indexOf(x.id)-'bac'.indexOf(y.id)).map(s=>`<figure><img src="img/trio_${({c:'clear',a:'pink',b:'berry'})[s.id]}_v4.jpg" alt="${esc(s.name)} gloss"><figcaption><span class="dot" style="background:${s.dot}"></span>${esc(s.name)}</figcaption></figure>`).join('');
 
   // on-the-lips viewer
   const KEY={c:'clear',a:'rose',b:'plum'};
