@@ -7,7 +7,7 @@
 <meta name="description" content="Bitchin' Law™ Peptide Lip Gloss. Clear, Rose and Plum. 3 Shades. 1 Attitude. Coming soon to the USA.">
 <meta property="og:title" content="Bitchin' Law™ — Peptide Lip Gloss">
 <meta property="og:description" content="3 Shades. 1 Attitude. Coming soon to the USA.">
-<meta property="og:image" content="https://bitchinlaw.com/img/cover.jpg">
+<meta property="og:image" content="https://bitchinlaw.com/img/cover2.jpg">
 <meta name="theme-color" content="#f6f2ec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -209,6 +209,52 @@ footer a:hover{color:#ece5d9}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity 1s ease,transform 1s ease}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none}*{transition:none!important}}
+
+/* ---------- refinements ---------- */
+.swipe{display:none}
+.legend li{align-items:start}
+.legend .dot{margin-top:4px}
+.banner-meta{gap:12px 24px}
+.ceo-note{text-align:left}
+@media(max-width:760px){
+  .band{padding:56px 20px}
+  h2{font-size:clamp(30px,8vw,38px)}
+  .head{margin-bottom:24px}
+  /* cover */
+  .cover-pic{margin:0 -0px}
+  .cover .tagline{font-size:22px;margin-bottom:22px}
+  .hero-cta{flex-direction:column;align-items:stretch;padding:0 10px}
+  .hero-cta .btn{width:100%}
+  .ceo-note{margin-top:36px;padding:24px 20px 0;border-top:1px solid var(--line);text-align:center;align-items:center}
+  .ceo-note p:last-child{font-size:15px}
+  /* products: swipeable row */
+  .row{display:flex;max-width:none;margin:0 -20px;padding:0 20px 8px;scroll-padding-inline:20px;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .row::-webkit-scrollbar{display:none}
+  .prod{flex:0 0 72%;scroll-snap-align:start}
+  .prod .pic{aspect-ratio:1/1}
+  .prod h3{font-size:24px}
+  .prod p{font-size:14px}
+  /* on the lips */
+  .lips .head{flex-direction:column;align-items:flex-start}
+  .banner{aspect-ratio:3/2;margin:0 -20px}
+  .banner img{object-position:50% 40%}
+  .banner-meta{flex-direction:column}
+  /* swatches */
+  .arms-wrap{margin:0 -20px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+  .arms-wrap::-webkit-scrollbar{display:none}
+  .arms{width:760px;max-width:none;aspect-ratio:auto;object-fit:initial}
+  .swipe{display:block;font-size:13px;color:var(--soft);margin:10px 0 0;letter-spacing:.04em}
+  .sk-row{flex-direction:column;align-items:stretch}
+  .sk-row .legend{flex:none}
+  .sk-row .btn{width:100%}
+  /* case */
+  .case-grid img{margin:0 -20px;width:calc(100% + 40px);max-width:none}
+  .steps li{grid-template-columns:40px minmax(0,1fr)}
+  .case-grid .btn{width:100%}
+  /* list */
+  .picks label{padding:4px 14px 4px 6px;font-size:14px;min-height:44px}
+  .picks .dot{width:24px;height:24px}
+}
 </style>
 </head>
 <body>
@@ -230,7 +276,7 @@ footer a:hover{color:#ece5d9}
 <main id="top">
   <section class="cover">
     <h1 class="sr">Bitchin’ Law™ Lip Care: Peptide Lip Gloss in Clear, Rose and Plum</h1>
-    <div class="cover-pic"><img src="img/cover.jpg" alt="Bitchin’ Law Lip Care: our CEO, a chihuahua in cat-eye sunglasses and red faux fur, beside Plum, Rose and Clear black-cap glosses" width="1206" height="956"></div>
+    <div class="cover-pic"><img src="img/cover2.jpg" alt="Bitchin’ Law Lip Care: our CEO, a chihuahua in cat-eye sunglasses and red faux fur, beside Plum, Rose and Clear black-cap glosses" width="1206" height="956"></div>
     <div class="cover-foot">
       <div class="kicker">Peptide Lip Gloss · Clear · Rose · Plum</div>
       <p class="tagline">Because average is out of order.</p>
@@ -269,7 +315,8 @@ footer a:hover{color:#ece5d9}
         <div><p class="label">Swatched on skin</p><h2>Every shade, every skin tone.</h2></div>
         <p class="lede">Glass-like shine with a fine pearl shimmer, shown from fair to deep.</p>
       </div>
-      <img class="arms reveal" src="img/arms_v2.jpg" alt="Clear, Rose and Plum gloss swatched on four forearms from fair to deep skin" width="1448" height="520" loading="lazy">
+      <div class="arms-wrap reveal"><img class="arms" src="img/arms_v2.jpg" alt="Clear, Rose and Plum gloss swatched on four forearms from fair to deep skin" width="1448" height="520" loading="lazy"></div>
+      <p class="swipe">Swipe to see all four skin tones →</p>
       <div class="sk-row reveal"><ul class="legend" id="legend"></ul><a class="btn" href="#list">Notify me at launch</a></div>
     </div>
   </section>
