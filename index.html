@@ -7,7 +7,7 @@
 <meta name="description" content="Bitchin' Law™ Peptide Lip Gloss. Clear, Rose and Plum. 3 Shades. 1 Attitude. Coming soon to the USA.">
 <meta property="og:title" content="Bitchin' Law™ — Peptide Lip Gloss">
 <meta property="og:description" content="3 Shades. 1 Attitude. Coming soon to the USA.">
-<meta property="og:image" content="https://bitchinlaw.com/img/ceo.jpg">
+<meta property="og:image" content="https://bitchinlaw.com/img/cover.jpg">
 <meta name="theme-color" content="#f6f2ec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -57,6 +57,19 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,242,236,.92);backdro
 .nav .right .btn{min-height:42px;padding:0 20px}
 @media(max-width:860px){.nav{grid-template-columns:auto 1fr}.nav nav.left{display:none}.brand{text-align:left}}
 
+/* cover */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cover{background:linear-gradient(#ebded0 0,#ebded0 62%,var(--ivory) 100%);text-align:center;padding:0 max(5vw,20px) clamp(48px,6vw,80px)}
+.cover-pic{max-width:1060px;margin:0 auto}
+.cover-pic img{width:100%;height:auto;
+  -webkit-mask-image:linear-gradient(to right,transparent 0,#000 7%,#000 97.5%,transparent 100%),linear-gradient(to bottom,#000 0,#000 80%,transparent 100%);
+  -webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent 0,#000 7%,#000 97.5%,transparent 100%),linear-gradient(to bottom,#000 0,#000 80%,transparent 100%);mask-composite:intersect}
+.cover-foot{margin-top:6px;position:relative}
+.cover .kicker{font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--champ);margin-bottom:14px}
+.cover .tagline{margin:0 auto 28px;font:400 italic clamp(22px,2.6vw,30px)/1.3 "Bodoni Moda",serif;color:var(--ink)}
+@media(max-width:700px){.cover{padding-inline:0}.cover-pic img{-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 82%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0,#000 82%,transparent 100%)}.cover-foot{margin-top:4px;padding:0 20px}.cover .kicker{letter-spacing:.2em;font-size:12px}.ceo-note{padding:0 20px;flex-direction:column;gap:10px;align-items:flex-start}}
+header{background:rgba(235,222,208,.94)}
+.announce{background:var(--ink)}
 /* hero */
 .hero{text-align:center;padding:clamp(48px,7vw,96px) max(5vw,20px) 0}
 .hero .kicker{font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--champ);margin-bottom:22px}
@@ -215,15 +228,17 @@ footer a:hover{color:#ece5d9}
 </header>
 
 <main id="top">
-  <section class="hero">
-    <div class="kicker">Peptide Lip Gloss</div>
-    <h1 class="lockup">BITCHIN’ LAW<sup>™</sup><span>LIP CARE</span></h1>
-    <p class="tagline">Because average is out of order.</p>
-    <div class="hero-cta">
-      <a class="btn" href="#collection">Discover the shades</a>
-      <a class="btn line" href="#list">Join the list</a>
+  <section class="cover">
+    <h1 class="sr">Bitchin’ Law™ Lip Care: Peptide Lip Gloss in Clear, Rose and Plum</h1>
+    <div class="cover-pic"><img src="img/cover.jpg" alt="Bitchin’ Law Lip Care: our CEO, a chihuahua in cat-eye sunglasses and red faux fur, beside Plum, Rose and Clear black-cap glosses" width="1206" height="956"></div>
+    <div class="cover-foot">
+      <div class="kicker">Peptide Lip Gloss · Clear · Rose · Plum</div>
+      <p class="tagline">Because average is out of order.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#collection">Discover the shades</a>
+        <a class="btn line" href="#list">Join the list</a>
+      </div>
     </div>
-    <div class="portrait"><img src="img/ceo.jpg" alt="Our CEO, a chihuahua in cat-eye sunglasses and red faux fur, beside two black-cap Bitchin' Law glosses" width="1100" height="644"></div>
     <div class="ceo-note"><p class="label">Meet the CEO</p><p>Poised. Slightly judgmental. Never wrong. Bitchin’ Law was created for those who refuse to settle: a plush, high-shine peptide gloss that works as hard as you do.</p></div>
   </section>
 
