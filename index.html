@@ -7,7 +7,7 @@
 <meta name="description" content="Bitchin' Law™ Peptide Lip Gloss. Clear, Rose and Plum. 3 Shades. 1 Attitude. Coming soon to the USA.">
 <meta property="og:title" content="Bitchin' Law™ — Peptide Lip Gloss">
 <meta property="og:description" content="3 Shades. 1 Attitude. Coming soon to the USA.">
-<meta property="og:image" content="https://bitchinlaw.com/img/hero.jpg">
+<meta property="og:image" content="https://bitchinlaw.com/img/hero_tubes.jpg">
 <meta name="theme-color" content="#f6f2ec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -65,8 +65,9 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,242,236,.92);backdro
 .lockup span{display:block;margin-top:18px;font:300 clamp(13px,1.5vw,17px)/1 Jost,sans-serif;letter-spacing:.6em;text-indent:.6em}
 .tagline{margin:26px auto 30px;font:400 italic clamp(19px,2.2vw,24px)/1.3 "Bodoni Moda",serif;color:var(--soft)}
 .hero-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.portrait{margin:clamp(44px,6vw,80px) auto 0;max-width:1240px;height:clamp(380px,56vw,700px);overflow:hidden;background:#efe8de}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.portrait{margin:clamp(44px,6vw,80px) auto 0;max-width:1240px;aspect-ratio:996/418;overflow:hidden;background:#efe8de}
+.portrait img{width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){.portrait{aspect-ratio:4/3}.portrait img{object-position:28% 50%}}
 
 /* collection */
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,52px)}
@@ -106,9 +107,22 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,242,236,.92);backdro
 .shade-ex{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--champ);margin-bottom:10px}
 @media(max-width:860px){.lips-grid{grid-template-columns:1fr}}
 
+.banner{margin:0;overflow:hidden;background:#d9b9a3;aspect-ratio:2/1}
+.banner img{width:100%;height:100%;object-fit:cover;transition:opacity .4s}
+.banner-meta{display:flex;gap:24px;align-items:baseline;flex-wrap:wrap;margin-top:18px}
+.banner-meta p{margin:0}
+.sk-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.sk-grid img{width:100%}
+.legend{list-style:none;margin:26px 0 32px;padding:0;border-top:1px solid var(--line)}
+.legend li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.legend b{font:400 20px/1.2 "Bodoni Moda",serif;display:block}
+.legend span.t{font-size:15px;color:var(--soft)}
+.legend .dot{width:22px;height:22px}
+@media(max-width:860px){.sk-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.banner{aspect-ratio:4/3}.banner img{object-position:30% 50%}}
 /* case */
 .case-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
-.case-grid img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.case-grid img{width:100%;height:auto;aspect-ratio:840/585;object-fit:cover}
 .steps{list-style:none;margin:28px 0 34px;padding:0;border-top:1px solid var(--line)}
 .steps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--soft)}
 .steps i{font:italic 400 20px/1.3 "Bodoni Moda",serif;color:var(--champ)}
@@ -189,7 +203,8 @@ footer a:hover{color:#ece5d9}
   <div class="nav">
     <nav class="left" aria-label="Main">
       <a href="#collection">Collection</a>
-      <a href="#lips">Swatches</a>
+      <a href="#lips">On the lips</a>
+      <a href="#swatches">Swatches</a>
       <a href="#case">The Case</a>
     </nav>
     <a class="brand" href="#top">Bitchin’ Law<sup>™</sup></a>
@@ -206,7 +221,7 @@ footer a:hover{color:#ece5d9}
       <a class="btn" href="#collection">Discover the shades</a>
       <a class="btn line" href="#list">Join the list</a>
     </div>
-    <div class="portrait"><img src="img/hero.jpg" alt="Our CEO: a long-haired chihuahua in cat-eye sunglasses, red faux fur and a gold BL chain" width="1100" height="803"></div>
+    <div class="portrait"><img src="img/hero_tubes.jpg" alt="Bitchin' Law Peptide Lip Gloss in Clear, Rose and Plum on a marble tray beside a white peony" width="996" height="418"></div>
   </section>
 
   <section class="band" id="collection">
@@ -220,25 +235,32 @@ footer a:hover{color:#ece5d9}
   </section>
 
   <section class="band lips" id="lips">
-    <div class="wrap lips-grid">
-      <div class="reveal">
-        <div class="stage" id="stage"><img id="swImg" src="img/sw_rose_fair.jpg" alt="" width="900" height="600"><span class="cap">Digital render · swatch photos coming at launch</span></div>
+    <div class="wrap">
+      <div class="head reveal">
+        <div><p class="label">On the lips</p><h2 id="shName">Rose</h2></div>
+        <div class="sw" id="shadeBtns" role="group" aria-label="Shade"></div>
       </div>
+      <figure class="banner reveal"><img id="lipImg" src="img/lips_rose.jpg" alt="" width="1600" height="800"></figure>
+      <div class="banner-meta reveal"><span class="shade-ex" id="shEx"></span><p class="lede" id="shDesc"></p></div>
+    </div>
+  </section>
+
+  <section class="band" id="swatches">
+    <div class="wrap sk-grid">
+      <img class="reveal" src="img/arms.jpg" alt="Clear, Rose and Plum gloss swatched on four forearms from fair to deep skin" width="1448" height="1086" loading="lazy">
       <div class="reveal">
-        <p class="label">Swatched</p>
-        <div class="shade-ex" id="shEx"></div>
-        <p class="shade-name" id="shName"></p>
-        <p class="lede" id="shDesc"></p>
-        <div class="ctrl"><h4>Shade</h4><div class="sw" id="shadeBtns" role="group" aria-label="Shade"></div></div>
-        <div class="ctrl"><h4>Skin tone</h4><div class="sw" id="toneBtns" role="group" aria-label="Skin tone"></div></div>
-        <div class="ctrl"><h4>All three on this skin tone</h4><div class="strokes" id="strokes"></div></div>
+        <p class="label">Swatched on skin</p>
+        <h2>Every shade, every skin tone.</h2>
+        <p class="lede">Glass-like shine with a fine pearl shimmer, shown from fair to deep.</p>
+        <ul class="legend" id="legend"></ul>
+        <a class="btn" href="#list">Notify me at launch</a>
       </div>
     </div>
   </section>
 
   <section class="band" id="case">
     <div class="wrap case-grid">
-      <img class="reveal" src="img/exhibit_marble.jpg" alt="Open Bitchin' Law Exhibit A. B. C. box with Clear, Rose and Plum glosses on a marble table" width="1400" height="1050" loading="lazy">
+      <img class="reveal" src="img/case_box.jpg" alt="Open Bitchin' Law Exhibit A. B. C. box with Clear, Rose and Plum glosses and the Legal Aid card on a marble counter" width="840" height="585" loading="lazy">
       <div class="reveal">
         <p class="label">The Full Case</p>
         <h2>Exhibit A. B. C.</h2>
@@ -323,7 +345,7 @@ footer a:hover{color:#ece5d9}
       </div>
       <div><h4>Shop</h4><ul id="footShop"></ul></div>
       <div><h4>House</h4><ul>
-        <li><a href="#lips">Swatches</a></li><li><a href="#case">Exhibit A. B. C.</a></li><li><a href="#ceo">Meet the CEO</a></li><li><a href="#faq">Case files</a></li><li><a href="#list">The list</a></li></ul></div>
+        <li><a href="#lips">On the lips</a></li><li><a href="#swatches">Swatches</a></li><li><a href="#case">Exhibit A. B. C.</a></li><li><a href="#ceo">Meet the CEO</a></li><li><a href="#faq">Case files</a></li><li><a href="#list">The list</a></li></ul></div>
     </div>
     <div class="legal">
       <span>© <span id="yr">2026</span> Bitchin’ Law™. All rights reserved.</span>
@@ -342,7 +364,7 @@ footer a:hover{color:#ece5d9}
     {id:'a',name:'Rose',ex:'Exhibit A · Soft Launch',desc:'The discovery phase. A soft, shimmering rose. Approachable, impossible to ignore.',img:'img/tube_pink.jpg',dot:'radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)',tint:'#c66f7a',alpha:.72,pearl:'#ffd9df',deep:false},
     {id:'b',name:'Plum',ex:'Exhibit B · Closing Argument',desc:'A deep, convincing plum that settles every debate.',img:'img/tube_berry.jpg',dot:'radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)',tint:'#6e1d36',alpha:.86,pearl:'#e7a3bb',deep:true}
   ];
-  const BOX={id:'box',name:'Exhibit A. B. C.',ex:'The Full Case',img:'img/exhibit_marble.jpg'};
+  const BOX={id:'box',name:'Exhibit A. B. C.',ex:'The Full Case',img:'img/case_box.jpg'};
   const TONES=[
     {id:'fair',name:'Fair',skin:'#f0d2c0',lip:'#d48f87',line:'#b8706a'},
     {id:'medium',name:'Medium',skin:'#c99172',lip:'#a5615a',line:'#7f453f'},
@@ -360,26 +382,20 @@ footer a:hover{color:#ece5d9}
       <div class="foot"><span class="soon">Coming soon</span><button class="tlink" type="button" data-notify="${s.id}">Notify me</button></div>
     </div></article>`).join('');
 
-  // swatch viewer (rendered swatches: img/sw_<shade>_<tone>.jpg)
+  // on-the-lips viewer
   const KEY={c:'clear',a:'rose',b:'plum'};
-  let shade=SHADES[1],tone=TONES[0];
-  const src=(s,t)=>`img/sw_${KEY[s.id]}_${t.id}.jpg`;
-  SHADES.forEach(s=>TONES.forEach(t=>{const i=new Image();i.src=src(s,t)}));
+  let shade=SHADES[1];
+  SHADES.forEach(s=>{const i=new Image();i.src=`img/lips_${KEY[s.id]}.jpg`});
   const drawLips=()=>{
-    const im=$('swImg');im.style.opacity=.2;
-    im.onload=()=>{im.style.opacity=1};
-    im.src=src(shade,tone);im.alt=`${shade.name} Peptide Lip Gloss swatched on ${tone.name.toLowerCase()} skin`;
+    const im=$('lipImg');im.style.opacity=.25;im.onload=()=>{im.style.opacity=1};
+    im.src=`img/lips_${KEY[shade.id]}.jpg`;im.alt=`${shade.name} Peptide Lip Gloss worn on four skin tones`;
     $('shName').textContent=shade.name;$('shEx').textContent=shade.ex;$('shDesc').textContent=shade.desc;
-    $('strokes').innerHTML=SHADES.map(s=>`<button class="stroke" type="button" data-id="${s.id}" aria-pressed="${s.id===shade.id}"><img src="${src(s,tone)}" alt=""><span>${esc(s.name)}</span></button>`).join('');
     document.querySelectorAll('#shadeBtns button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===shade.id)));
-    document.querySelectorAll('#toneBtns button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===tone.id)));
   };
-  $('strokes').addEventListener('click',e=>{const b=e.target.closest('.stroke');if(b){shade=SHADES.find(s=>s.id===b.dataset.id);drawLips()}});
   $('shadeBtns').innerHTML=SHADES.map(s=>`<button type="button" data-id="${s.id}"><span class="dot" style="background:${s.dot}"></span>${esc(s.name)}</button>`).join('');
-  $('toneBtns').innerHTML=TONES.map(t=>`<button type="button" data-id="${t.id}"><span class="dot" style="background:${t.skin}"></span>${esc(t.name)}</button>`).join('');
   $('shadeBtns').addEventListener('click',e=>{const b=e.target.closest('button');if(b){shade=SHADES.find(s=>s.id===b.dataset.id);drawLips()}});
-  $('toneBtns').addEventListener('click',e=>{const b=e.target.closest('button');if(b){tone=TONES.find(t=>t.id===b.dataset.id);drawLips()}});
   drawLips();
+  $('legend').innerHTML=SHADES.map(s=>`<li><span class="dot" style="background:${s.dot}"></span><div><b>${esc(s.name)}</b><span class="t">${esc(s.desc)}</span></div></li>`).join('');
 
   // list + footer
   const ALL=[...SHADES,BOX];
