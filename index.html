@@ -7,7 +7,7 @@
 <meta name="description" content="Bitchin' Law™. Too glam to give a damn. Peptide Lip Treatment for lips that behave badly, in Clear, Rose and Plum. Coming soon to the USA.">
 <meta property="og:title" content="Bitchin' Law™ — Peptide Lip Treatment">
 <meta property="og:description" content="Too glam to give a damn. Peptide Lip Treatment for lips that behave badly. Coming soon to the USA.">
-<meta property="og:image" content="https://bitchinlaw.com/img/cover_mia_glam2.jpg">
+<meta property="og:image" content="https://bitchinlaw.com/img/hero_scene.jpg">
 <meta name="theme-color" content="#f6f2ec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -83,6 +83,37 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,242,236,.92);backdro
 @media(max-width:820px){.cover-grid{grid-template-columns:1fr}.cover-pic{max-width:340px;margin:0 auto;justify-self:center}.trio img{height:200px}}
 header{background:rgba(235,222,208,.94)}
 .announce{background:var(--ink)}
+/* hero2: photo hero with live text */
+.hero2{position:relative;max-width:1400px;margin:0 auto;aspect-ratio:1159/619;container-type:inline-size;overflow:hidden;background:#e9ddd0}
+.h-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.h-mast{position:absolute;left:48.7%;top:2.2%;transform:translateX(-50%);text-align:center;z-index:1;width:60%}
+.h-kicker{font:500 max(11px,1.05cqw)/1 Jost,sans-serif;letter-spacing:.34em;text-indent:.34em;text-transform:uppercase;color:#2a2420}
+.h-title{margin:.7cqw 0 0;font:400 max(30px,4.3cqw)/1 "Bodoni Moda",Didot,serif;color:#141210;letter-spacing:.01em}
+.h-title sup{font-size:.32em;vertical-align:top;position:relative;top:.25em}
+.h-brand{margin:1cqw auto 0;font:400 max(11px,1.15cqw)/1 Jost,sans-serif;letter-spacing:.3em;text-indent:.3em;text-transform:uppercase;color:#2a2420;max-width:none}
+.h-labels{position:absolute;top:71.4%;left:59.2%;width:22.6%;display:flex;justify-content:space-between;z-index:1}
+.h-labels span{display:inline-flex;align-items:center;gap:.5cqw;font:400 max(12px,1.25cqw)/1 "Bodoni Moda",serif;color:#1b1713;width:33%;justify-content:center}
+.h-labels .dot{width:max(9px,.9cqw);height:max(9px,.9cqw);display:inline-block}
+.h-copy{position:absolute;left:69.6%;top:77%;transform:translateX(-50%);text-align:center;z-index:1;width:40%}
+.h-shades{margin:0;font:400 max(22px,2.5cqw)/1.1 "Bodoni Moda",serif;color:#141210;max-width:none}
+.h-tag{margin:.6cqw 0 0;font:italic 400 max(14px,1.4cqw)/1.2 "Bodoni Moda",serif;color:#3a322b;max-width:none}
+.h-cta{display:flex;gap:1.2cqw;justify-content:center;margin-top:1.6cqw}
+.h-cta .btn{min-height:max(40px,3.4cqw);padding:0 2.2cqw;font-size:max(11px,1.05cqw)}
+.h-cta .btn.line{background:rgba(250,246,239,.55)}
+.ceo-band{padding:clamp(28px,4vw,48px) max(5vw,20px) 0}
+.ceo-band .ceo-note{margin-top:0}
+@media(max-width:860px){
+  .hero2{aspect-ratio:auto;display:flex;flex-direction:column;container-type:normal;background:var(--ivory)}
+  .h-mast,.h-copy{position:static;transform:none;width:auto;padding:0 20px}
+  .h-mast{order:1;padding-top:28px;padding-bottom:18px}
+  .h-kicker{font-size:12px}.h-title{font-size:clamp(34px,10vw,48px);margin-top:10px}.h-brand{font-size:12px;margin-top:12px}
+  .h-img{position:static;order:2;aspect-ratio:4/3;height:auto;object-position:42% 50%}
+  .h-labels{position:static;order:3;width:auto;justify-content:center;gap:22px;padding:16px 20px 0}
+  .h-labels span{width:auto;font-size:15px;gap:7px}.h-labels .dot{width:11px;height:11px}
+  .h-copy{order:4;padding-top:14px;padding-bottom:8px}
+  .h-shades{font-size:28px}.h-tag{font-size:18px;margin-top:6px}
+  .h-cta{flex-direction:column;gap:10px;margin-top:20px}.h-cta .btn{min-height:50px;font-size:13px;padding:0 20px}
+}
 /* hero */
 .hero{text-align:center;padding:clamp(48px,7vw,96px) max(5vw,20px) 0}
 .hero .kicker{font-size:13px;letter-spacing:.34em;text-transform:uppercase;color:var(--champ);margin-bottom:22px}
@@ -297,24 +328,21 @@ footer a:hover{color:#ece5d9}
 </header>
 
 <main id="top">
-  <section class="cover">
-    <div class="mast">
-      <div class="kicker">Peptide Lip Treatment</div>
-      <h1 class="lockup">BITCHIN’ LAW<sup>™</sup></h1>
-      <p class="brandline">Too glam to give a damn</p>
+  <section class="hero2">
+    <div class="h-mast">
+      <div class="h-kicker">Peptide Lip Treatment</div>
+      <h1 class="h-title">BITCHIN’ LAW<sup>™</sup></h1>
+      <p class="h-brand">Too glam to give a damn</p>
     </div>
-    <div class="cover-grid">
-      <div class="cover-pic"><img src="img/cover_mia_glam2.jpg" alt="Our CEO Mia, a chihuahua in red faux fur and a gold BL chain" width="900" height="841"></div>
-      <div class="cover-side">
-        <div class="trio" id="trio"></div>
-        <p class="side-title">3 Shades. 1 Attitude.</p>
-        <p class="tagline">For lips that behave badly.</p>
-        <div class="hero-cta">
-          <a class="btn" href="#collection">Discover the shades</a>
-          <a class="btn line" href="#list">Join the list</a>
-        </div>
-      </div>
+    <img class="h-img" src="img/hero_scene.jpg" alt="Mia, our CEO, in red faux fur and her gold BL chain beside Plum, Rose and Clear Bitchin’ Law lip treatments on a marble vanity" width="1159" height="619">
+    <div class="h-labels"><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)"></i>Plum</span><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)"></i>Rose</span><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)"></i>Clear</span></div>
+    <div class="h-copy">
+      <p class="h-shades">3 Shades. 1 Attitude.</p>
+      <p class="h-tag">For lips that behave badly.</p>
+      <div class="h-cta"><a class="btn" href="#collection">Discover the shades</a><a class="btn line" href="#list">Join the list</a></div>
     </div>
+  </section>
+  <section class="ceo-band">
     <div class="ceo-note"><p class="label">Meet the CEO</p><p>Poised. Slightly judgmental. Never wrong. Bitchin’ Law was created for those who refuse to settle: a plush, high-shine peptide lip treatment that works as hard as you do.</p></div>
   </section>
 
@@ -468,7 +496,7 @@ footer a:hover{color:#ece5d9}
       <div class="foot"><span class="soon">Coming soon</span><button class="tlink" type="button" data-notify="${s.id}">Notify me</button></div>
     </div></article>`).join('');
 
-  $('trio').innerHTML=SHADES.slice().sort((x,y)=>'bac'.indexOf(x.id)-'bac'.indexOf(y.id)).map(s=>`<figure><img src="img/trio_${({c:'clear',a:'pink',b:'berry'})[s.id]}_v5.jpg" alt="${esc(s.name)} gloss"><figcaption><span class="dot" style="background:${s.dot}"></span>${esc(s.name)}</figcaption></figure>`).join('');
+  if($('trio'))$('trio').innerHTML=SHADES.slice().sort((x,y)=>'bac'.indexOf(x.id)-'bac'.indexOf(y.id)).map(s=>`<figure><img src="img/trio_${({c:'clear',a:'pink',b:'berry'})[s.id]}_v5.jpg" alt="${esc(s.name)} gloss"><figcaption><span class="dot" style="background:${s.dot}"></span>${esc(s.name)}</figcaption></figure>`).join('');
 
   // on-the-lips viewer
   const KEY={c:'clear',a:'rose',b:'plum'};
