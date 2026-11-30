@@ -56,6 +56,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(246,242,236,.92);backdro
 .nav .right{justify-self:end}
 .nav .right{display:flex;align-items:center;gap:6px}
 .nav .right .btn{min-height:42px;padding:0 20px}
+.w-sm{display:none}@media(max-width:600px){.w-lg{display:none}.w-sm{display:inline}}
 .ig-top{width:44px;height:44px;display:grid;place-items:center;color:var(--ink)}
 .ig-top svg{width:22px;height:22px;fill:currentColor}
 .ig-top:hover{color:var(--champ)}
@@ -333,7 +334,7 @@ footer a:hover{color:#ece5d9}
       <a href="#case">The Case</a>
     </nav>
     <a class="brand" href="#top">Bitchin’ Law<sup>™</sup></a>
-    <div class="right"><a class="btn" href="#list">Notify me</a><a class="ig-top" href="https://www.instagram.com/bitchin_law" target="_blank" rel="noopener" aria-label="Bitchin' Law on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2Zm0 1.8c2.7 0 3 0 4 .1 2.6.1 3.9 1.4 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.6-1.4 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.6-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.6 1.4-3.9 4-4 1-.1 1.3-.1 4-.1Z"/></svg></a></div>
+    <div class="right"><a class="btn" href="#list"><span class="w-lg">Join the waitlist</span><span class="w-sm">Waitlist</span></a><a class="ig-top" href="https://www.instagram.com/bitchin_law" target="_blank" rel="noopener" aria-label="Bitchin' Law on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM12 2c-2.7 0-3 0-4.1.1C4.3 2.2 2.2 4.3 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.6 2.2 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.6-.1 5.7-2.2 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.6-2.2-5.7-5.8-5.8C15 2 14.7 2 12 2Zm0 1.8c2.7 0 3 0 4 .1 2.6.1 3.9 1.4 4 4 .1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.6-1.4 3.9-4 4-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.6-.1-3.9-1.4-4-4-.1-1-.1-1.3-.1-4s0-3 .1-4c.1-2.6 1.4-3.9 4-4 1-.1 1.3-.1 4-.1Z"/></svg></a></div>
   </div>
 </header>
 
@@ -349,7 +350,7 @@ footer a:hover{color:#ece5d9}
     <div class="h-copy">
       <p class="h-shades">3 Shades. 1 Attitude.</p>
       <p class="h-tag">For lips that behave badly.</p>
-      <div class="h-cta"><a class="btn" href="#collection">Discover the shades</a><a class="btn line" href="#list">Join the list</a></div>
+      <div class="h-cta"><a class="btn" href="#collection">Discover the shades</a><a class="btn line" href="#list">Join the waitlist</a></div>
     </div>
     <a class="h-ceo" href="#ceo">Meet the CEO</a>
   </section>
@@ -361,7 +362,7 @@ footer a:hover{color:#ece5d9}
     <div class="wrap">
       <div class="head reveal">
         <div><p class="label">The Collection</p><h2>3 Shades. 1 Attitude.</h2></div>
-        <p class="lede"><em>For lips that behave badly.</em> A plush, high-shine peptide lip treatment that works as hard as you do. Coming soon to the USA.</p>
+        <p class="lede"><em>The verdict is in. Three exhibits. That’s all you need.</em> A plush, high-shine peptide lip treatment for lips that behave badly. Coming soon to the USA.</p>
       </div>
       <div class="row" id="row"></div>
     </div>
@@ -391,7 +392,7 @@ footer a:hover{color:#ece5d9}
         <figure><img src="img/arm_deep.jpg" alt="Plum, Rose and Clear swatched on deep skin" width="300" height="530" loading="lazy"><figcaption>Deep</figcaption></figure>
       </div>
       <p class="tone-key"><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)"></i>Clear</span><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)"></i>Rose</span><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)"></i>Plum</span><em>top to bottom on every arm</em></p>
-      <div class="sk-row reveal"><ul class="legend" id="legend"></ul><a class="btn" href="#list">Notify me at launch</a></div>
+      <div class="sk-row reveal"><ul class="legend" id="legend"></ul><a class="btn" href="#list">Join the waitlist</a></div>
     </div>
   </section>
 
@@ -416,15 +417,15 @@ footer a:hover{color:#ece5d9}
 
   <section class="band list" id="list">
     <div class="wrap reveal">
-      <p class="label">The List</p>
-      <h2>First access, by invitation</h2>
-      <p class="lede">Be the first to know when Bitchin’ Law arrives in the USA.</p>
+      <p class="label">The Waitlist</p>
+      <h2>The Full Case drops to the list first.</h2>
+      <p class="lede">Our first batch is small. Waitlist members get first access to Exhibit A. B. C. before anyone else. Mia has opinions about latecomers.</p>
       <form id="wlForm">
-        <fieldset class="picks" id="picks"><legend>Which shades are you considering?</legend></fieldset>
+        <fieldset class="picks" id="picks"><legend>Which exhibits are you here for?</legend></fieldset>
         <div class="field">
           <label for="wlEmail" style="position:absolute;left:-9999px">Email address</label>
           <input id="wlEmail" type="email" required placeholder="Email address" autocomplete="email">
-          <button class="btn" type="submit">Notify me</button>
+          <button class="btn" type="submit">Join the waitlist</button>
         </div>
         <p class="msg" role="status" aria-live="polite"></p>
       </form>
@@ -436,7 +437,7 @@ footer a:hover{color:#ece5d9}
       <p class="label">Case Files</p>
       <h2>Questions</h2>
       <details><summary>When do you launch?</summary><p>Soon, starting in the United States. List members hear first and shop first.</p></details>
-      <details><summary>Can I pre-order?</summary><p>Not yet. Join the list and you’ll have first access on launch day.</p></details>
+      <details><summary>Can I pre-order?</summary><p>Not yet. Join the waitlist: the Full Case goes to the list first, and the first batch is small.</p></details>
       <details><summary>What is a peptide lip treatment?</summary><p>A plush, high-shine lip treatment with peptides in the formula, with the shine of a gloss. Full ingredient lists will be on each product page at launch.</p></details>
       <details><summary>Where do you ship?</summary><p>The United States first. Tell us where you are when you join the list.</p></details>
       <details><summary>Who is the CEO?</summary><p>Our resident chihuahua. Poised, slightly judgmental, never wrong.</p></details>
@@ -448,7 +449,7 @@ footer a:hover{color:#ece5d9}
   <button class="x" type="button" aria-label="Close" id="dlgClose">×</button>
   <div class="dlg">
     <div class="pic"><img id="dlgImg" src="" alt=""></div>
-    <div><div class="prod"><span class="ex" id="dlgEx"></span></div><h3 id="dlgTitle"></h3><p>Coming soon to the USA. Leave your email and we’ll tell you the moment it arrives.</p></div>
+    <div><div class="prod"><span class="ex" id="dlgEx"></span></div><h3 id="dlgTitle"></h3><p>Coming soon to the USA. Leave your email and we’ll summon you the moment it lands.</p></div>
     <form id="dlgForm">
       <div class="field">
         <label for="dlgEmail" style="position:absolute;left:-9999px">Email address</label>
@@ -490,6 +491,9 @@ footer a:hover{color:#ece5d9}
     {id:'a',name:'Rose',ex:'Exhibit B · The romantic one',desc:'The flattering, romantic flush. Soft, shimmering rose.',img:'img/tube_pink_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)',tint:'#c66f7a',alpha:.72,pearl:'#ffd9df',deep:false},
     {id:'c',name:'Clear',ex:'Exhibit A · The everyday one',desc:'Your lips, but better. Universal crystal shine with a blue-pearl shift.',img:'img/tube_clear_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)',tint:'#dfe9f5',alpha:.18,pearl:'#cfe0ff',deep:false}
   ];
+  // Launch switch per shade: set status to 'backorder' or 'soldout' when stock runs out.
+  const STATUS={b:'soon',a:'soon',c:'soon',box:'soon'};
+  const statusLine=(id,name)=>STATUS[id]==='backorder'?`Objection sustained: ${name} is on backorder.`:STATUS[id]==='soldout'?`Case closed: ${name} is sold out.`:'Coming soon';
   const BOX={id:'box',name:'Exhibit A. B. C.',ex:'The Full Case',img:'img/case_box_v5.jpg'};
   const TONES=[
     {id:'fair',name:'Fair',skin:'#f0d2c0',lip:'#d48f87',line:'#b8706a'},
@@ -505,13 +509,13 @@ footer a:hover{color:#ece5d9}
     <div class="meta"><span class="ex">${esc(s.ex)}</span>
       <h3><span class="dot" style="background:${s.dot}"></span>${esc(s.name)}</h3>
       <p>${esc(s.desc)}</p>
-      <div class="foot"><span class="soon">Coming soon</span><button class="tlink" type="button" data-notify="${s.id}">Notify me</button></div>
+      <div class="foot"><span class="soon">${esc(statusLine(s.id,s.name))}</span><button class="tlink" type="button" data-notify="${s.id}">${STATUS[s.id]==='soon'?'Notify me':'Join the waitlist'}</button></div>
     </div></article>`).join('')+`<article class="prod case-card reveal">
     <div class="pic"><span class="tag-best">Best way to buy</span><img src="img/case_box_v5.jpg" alt="The Full Case: Exhibit A. B. C. box with all three shades" loading="lazy"></div>
     <div class="meta"><span class="ex">The Full Case</span>
       <h3>All three. Case closed.</h3>
       <p>Clear, Rose and Plum in a keepsake case with the Legal Aid card. The complete collection, day to night.</p>
-      <div class="foot"><span class="soon">Coming soon</span><button class="tlink" type="button" data-notify="box">Notify me</button></div>
+      <div class="foot"><span class="soon">${esc(statusLine('box','The Full Case'))}</span><button class="tlink" type="button" data-notify="box">Join the waitlist</button></div>
     </div></article>`;
 
   if($('trio'))$('trio').innerHTML=SHADES.slice().sort((x,y)=>'bac'.indexOf(x.id)-'bac'.indexOf(y.id)).map(s=>`<figure><img src="img/trio_${({c:'clear',a:'pink',b:'berry'})[s.id]}_v5.jpg" alt="${esc(s.name)} gloss"><figcaption><span class="dot" style="background:${s.dot}"></span>${esc(s.name)}</figcaption></figure>`).join('');
@@ -537,12 +541,12 @@ footer a:hover{color:#ece5d9}
   $('footShop').innerHTML=ALL.map(s=>`<li><a href="#collection" data-notify="${s.id}">${esc(s.name)}</a></li>`).join('');
 
   const submit=async(email,shades,msgEl,form)=>{
-    if(!WAITLIST_ENDPOINT){msgEl.textContent='The list opens very soon. Please check back shortly.';return}
+    if(!WAITLIST_ENDPOINT){msgEl.textContent='The court isn’t in session yet. Try again very soon.';return}
     try{
       const r=await fetch(WAITLIST_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({email,shades:shades.join(', ')||'none picked',source:'bitchinlaw.com',_subject:'New Bitchin\' Law launch-list sign-up',_template:'table',_captcha:'false'})});
       if(!r.ok)throw 0;
-      msgEl.textContent='Thank you. You’re on the list.';form.reset();
-    }catch(e){msgEl.textContent='Something went wrong. Please try again.'}
+      msgEl.textContent='Noted for the record. You’re on the list.';form.reset();
+    }catch(e){msgEl.textContent='Objection. Something went wrong. Please try again.'}
   };
   const wl=$('wlForm');
   wl.addEventListener('submit',e=>{e.preventDefault();submit($('wlEmail').value,[...wl.querySelectorAll('input[name=shade]:checked')].map(i=>i.value),wl.querySelector('.msg'),wl)});
