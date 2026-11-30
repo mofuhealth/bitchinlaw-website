@@ -132,9 +132,11 @@ header{background:rgba(235,222,208,.94)}
 /* collection */
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(32px,4vw,52px)}
 .head p{margin:0}
-.row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
+.row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px)}
 .prod{display:flex;flex-direction:column}
 .prod .pic{background:var(--white);aspect-ratio:4/5;display:grid;place-items:center;overflow:hidden;position:relative}
+.case-card .pic{display:block}.case-card .pic img{height:100%;width:100%;object-fit:cover;object-position:50% 60%}
+.tag-best{position:absolute;top:12px;left:12px;z-index:1;background:var(--ink);color:var(--ivory);font:500 11px/1 Jost,sans-serif;letter-spacing:.2em;text-transform:uppercase;padding:8px 10px}
 .prod .pic img{height:92%;width:auto;object-fit:contain;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
 .prod:hover .pic img{transform:translateY(-6px)}
 .prod .meta{padding:22px 2px 0;display:grid;gap:6px}
@@ -144,7 +146,9 @@ header{background:rgba(235,222,208,.94)}
 .prod p{font-size:15px;color:var(--soft);margin:0}
 .prod .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:12px}
 .prod .soon{font-size:13px;color:var(--soft);letter-spacing:.04em}
+@media(max-width:1100px){.row{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.row{grid-template-columns:1fr;max-width:420px;margin:0 auto}}
+.case-card{order:-1}
 
 /* on the lips */
 .lips{background:var(--bone)}
@@ -185,6 +189,10 @@ header{background:rgba(235,222,208,.94)}
 /* case */
 .case-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
 .case-grid img{width:100%;height:auto;aspect-ratio:1056/1087;object-fit:cover}
+.exhibits{list-style:none;margin:22px 0 6px;padding:0;border-top:1px solid var(--line)}
+.exhibits li{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0;border-bottom:1px solid var(--line)}
+.exhibits b{font:400 18px "Bodoni Moda",serif}
+.exhibits span{color:var(--soft);font-size:15px}
 .steps{list-style:none;margin:28px 0 34px;padding:0;border-top:1px solid var(--line)}
 .steps li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px;color:var(--soft)}
 .steps i{font:italic 400 20px/1.3 "Bodoni Moda",serif;color:var(--champ)}
@@ -393,11 +401,12 @@ footer a:hover{color:#ece5d9}
       <div class="reveal">
         <p class="label">The Full Case</p>
         <h2>Exhibit A. B. C.</h2>
-        <p class="lede">Plum, Rose and Clear in a keepsake case, with <em>Legal Aid</em>, your application card.</p>
+        <p class="lede">You aren’t buying a gloss. You’re building a case. Three exhibits, one keepsake box, with <em>Legal Aid</em>, your application card.</p>
+        <ul class="exhibits"><li><b>Exhibit A · Clear</b><span>Your lips, but better. Every day.</span></li><li><b>Exhibit B · Rose</b><span>The flattering, romantic flush.</span></li><li><b>Exhibit C · Plum</b><span>The bold evening statement.</span></li></ul>
         <ol class="steps">
           <li><i>I.</i><span><b>Opening statement.</b> Begin with clean, bare lips.</span></li>
-          <li><i>II.</i><span><b>Present the evidence.</b> One swipe of Rose or Plum, centre outward.</span></li>
-          <li><i>III.</i><span><b>Call the star witness.</b> Clear on top for an icy blue-pearl finish.</span></li>
+          <li><i>II.</i><span><b>Present the evidence.</b> Exhibit A alone, or one swipe of B or C, centre outward.</span></li>
+          <li><i>III.</i><span><b>Call the star witness.</b> Exhibit A over B or C for extra blue-pearl shine.</span></li>
           <li><i>IV.</i><span><b>Objection sustained.</b> Reapply whenever someone disagrees.</span></li>
         </ol>
         <button class="btn" type="button" data-notify="box">Notify me about the case</button>
@@ -477,9 +486,9 @@ footer a:hover{color:#ece5d9}
   const WAITLIST_ENDPOINT = 'https://formsubmit.co/ajax/mia@bitchinlaw.com';
 
   const SHADES=[
-    {id:'b',name:'Plum',ex:'Exhibit B · Closing Argument',desc:'A deep, convincing plum that settles every debate.',img:'img/tube_berry_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)',tint:'#6e1d36',alpha:.86,pearl:'#e7a3bb',deep:true},
-    {id:'a',name:'Rose',ex:'Exhibit A · Soft Launch',desc:'The discovery phase. A soft, shimmering rose. Approachable, impossible to ignore.',img:'img/tube_pink_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)',tint:'#c66f7a',alpha:.72,pearl:'#ffd9df',deep:false},
-    {id:'c',name:'Clear',ex:'Exhibit C · Main Character',desc:'Icy crystal with a blue-pearl shift that neutralises warmth and brightens your smile.',img:'img/tube_clear_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)',tint:'#dfe9f5',alpha:.18,pearl:'#cfe0ff',deep:false}
+    {id:'b',name:'Plum',ex:'Exhibit C · The bold one',desc:'The bold evening statement. Deep wine-plum with fine shimmer.',img:'img/tube_berry_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)',tint:'#6e1d36',alpha:.86,pearl:'#e7a3bb',deep:true},
+    {id:'a',name:'Rose',ex:'Exhibit B · The romantic one',desc:'The flattering, romantic flush. Soft, shimmering rose.',img:'img/tube_pink_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)',tint:'#c66f7a',alpha:.72,pearl:'#ffd9df',deep:false},
+    {id:'c',name:'Clear',ex:'Exhibit A · The everyday one',desc:'Your lips, but better. Universal crystal shine with a blue-pearl shift.',img:'img/tube_clear_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)',tint:'#dfe9f5',alpha:.18,pearl:'#cfe0ff',deep:false}
   ];
   const BOX={id:'box',name:'Exhibit A. B. C.',ex:'The Full Case',img:'img/case_box_v5.jpg'};
   const TONES=[
@@ -497,7 +506,13 @@ footer a:hover{color:#ece5d9}
       <h3><span class="dot" style="background:${s.dot}"></span>${esc(s.name)}</h3>
       <p>${esc(s.desc)}</p>
       <div class="foot"><span class="soon">Coming soon</span><button class="tlink" type="button" data-notify="${s.id}">Notify me</button></div>
-    </div></article>`).join('');
+    </div></article>`).join('')+`<article class="prod case-card reveal">
+    <div class="pic"><span class="tag-best">Best way to buy</span><img src="img/case_box_v5.jpg" alt="The Full Case: Exhibit A. B. C. box with all three shades" loading="lazy"></div>
+    <div class="meta"><span class="ex">The Full Case</span>
+      <h3>All three. Case closed.</h3>
+      <p>Clear, Rose and Plum in a keepsake case with the Legal Aid card. The complete collection, day to night.</p>
+      <div class="foot"><span class="soon">Coming soon</span><button class="tlink" type="button" data-notify="box">Notify me</button></div>
+    </div></article>`;
 
   if($('trio'))$('trio').innerHTML=SHADES.slice().sort((x,y)=>'bac'.indexOf(x.id)-'bac'.indexOf(y.id)).map(s=>`<figure><img src="img/trio_${({c:'clear',a:'pink',b:'berry'})[s.id]}_v5.jpg" alt="${esc(s.name)} gloss"><figcaption><span class="dot" style="background:${s.dot}"></span>${esc(s.name)}</figcaption></figure>`).join('');
 
