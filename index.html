@@ -7,7 +7,7 @@
 <meta name="description" content="Bitchin' Law™. Too glam to give a damn. Peptide Lip Treatment for lips that behave badly, in Plum, Rose and Clear. Coming soon to the USA.">
 <meta property="og:title" content="Bitchin' Law™ — Peptide Lip Treatment">
 <meta property="og:description" content="Too glam to give a damn. Peptide Lip Treatment for lips that behave badly. Coming soon to the USA.">
-<meta property="og:image" content="https://bitchinlaw.com/img/hero_scene_g2.jpg">
+<meta property="og:image" content="https://bitchinlaw.com/img/hero_scene_g3.jpg">
 <meta name="theme-color" content="#f6f2ec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -345,7 +345,7 @@ footer a:hover{color:#ece5d9}
       <h1 class="h-title">BITCHIN’ LAW<sup>™</sup></h1>
       <p class="h-brand">Too glam to give a damn</p>
     </div>
-    <img class="h-img" src="img/hero_scene_g2.jpg" alt="Mia, our CEO, in red faux fur and her gold BL chain beside Plum, Rose and Clear Bitchin’ Law lip treatments on a marble vanity" width="1159" height="619">
+    <img class="h-img" src="img/hero_scene_g3.jpg" alt="Mia, our CEO, in red faux fur and her gold BL chain beside Plum, Rose and Clear Bitchin’ Law lip treatments on a marble vanity" width="1159" height="619">
     <div class="h-labels"><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)"></i>Plum</span><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)"></i>Rose</span><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)"></i>Clear</span></div>
     <div class="h-copy">
       <p class="h-shades">3 Shades. 1 Attitude.</p>
@@ -398,7 +398,7 @@ footer a:hover{color:#ece5d9}
 
   <section class="band" id="case">
     <div class="wrap case-grid">
-      <img class="reveal" src="img/case_box_v5.jpg" alt="Open Bitchin' Law Exhibit A. B. C. box with Plum, Rose and Clear lip treatments and the Legal Aid card on a marble counter" width="1056" height="1087" loading="lazy">
+      <img class="reveal" src="img/case_box_v6.jpg" alt="Open Bitchin' Law Exhibit A. B. C. box with Plum, Rose and Clear lip treatments and the Legal Aid card on a marble counter" width="1056" height="1087" loading="lazy">
       <div class="reveal">
         <p class="label">The Full Case</p>
         <h2>Exhibit A. B. C.</h2>
@@ -487,14 +487,14 @@ footer a:hover{color:#ece5d9}
   const WAITLIST_ENDPOINT = 'https://formsubmit.co/ajax/mia@bitchinlaw.com';
 
   const SHADES=[
-    {id:'b',name:'Plum',ex:'Exhibit C · The bold one',desc:'The bold evening statement. Deep wine-plum with fine shimmer.',img:'img/tube_berry_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)',tint:'#6e1d36',alpha:.86,pearl:'#e7a3bb',deep:true},
-    {id:'a',name:'Rose',ex:'Exhibit B · The romantic one',desc:'The flattering, romantic flush. Soft, shimmering rose.',img:'img/tube_pink_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)',tint:'#c66f7a',alpha:.72,pearl:'#ffd9df',deep:false},
-    {id:'c',name:'Clear',ex:'Exhibit A · The everyday one',desc:'Your lips, but better. Universal crystal shine with a blue-pearl shift.',img:'img/tube_clear_v5.jpg',dot:'radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)',tint:'#dfe9f5',alpha:.18,pearl:'#cfe0ff',deep:false}
+    {id:'b',name:'Plum',ex:'Exhibit C · The bold one',desc:'The bold evening statement. Deep wine-plum with fine shimmer.',img:'img/tube_berry_v6.jpg',dot:'radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)',tint:'#6e1d36',alpha:.86,pearl:'#e7a3bb',deep:true},
+    {id:'a',name:'Rose',ex:'Exhibit B · The romantic one',desc:'The flattering, romantic flush. Soft, shimmering rose.',img:'img/tube_pink_v6.jpg',dot:'radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)',tint:'#c66f7a',alpha:.72,pearl:'#ffd9df',deep:false},
+    {id:'c',name:'Clear',ex:'Exhibit A · The everyday one',desc:'Your lips, but better. Universal crystal shine with a blue-pearl shift.',img:'img/tube_clear_v6.jpg',dot:'radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)',tint:'#dfe9f5',alpha:.18,pearl:'#cfe0ff',deep:false}
   ];
   // Launch switch per shade: set status to 'backorder' or 'soldout' when stock runs out.
   const STATUS={b:'soon',a:'soon',c:'soon',box:'soon'};
   const statusLine=(id,name)=>STATUS[id]==='backorder'?`Objection sustained: ${name} is on backorder.`:STATUS[id]==='soldout'?`Case closed: ${name} is sold out.`:'Coming soon';
-  const BOX={id:'box',name:'Exhibit A. B. C.',ex:'The Full Case',img:'img/case_box_v5.jpg'};
+  const BOX={id:'box',name:'Exhibit A. B. C.',ex:'The Full Case',img:'img/case_box_v6.jpg'};
   const TONES=[
     {id:'fair',name:'Fair',skin:'#f0d2c0',lip:'#d48f87',line:'#b8706a'},
     {id:'medium',name:'Medium',skin:'#c99172',lip:'#a5615a',line:'#7f453f'},
@@ -511,7 +511,7 @@ footer a:hover{color:#ece5d9}
       <p>${esc(s.desc)}</p>
       <div class="foot"><span class="soon">${esc(statusLine(s.id,s.name))}</span><button class="tlink" type="button" data-notify="${s.id}">${STATUS[s.id]==='soon'?'Notify me':'Join the waitlist'}</button></div>
     </div></article>`).join('')+`<article class="prod case-card reveal">
-    <div class="pic"><span class="tag-best">Best way to buy</span><img src="img/case_box_v5.jpg" alt="The Full Case: Exhibit A. B. C. box with all three shades" loading="lazy"></div>
+    <div class="pic"><span class="tag-best">Best way to buy</span><img src="img/case_box_v6.jpg" alt="The Full Case: Exhibit A. B. C. box with all three shades" loading="lazy"></div>
     <div class="meta"><span class="ex">The Full Case</span>
       <h3>All three. Case closed.</h3>
       <p>Clear, Rose and Plum in a keepsake case with the Legal Aid card. The complete collection, day to night.</p>
