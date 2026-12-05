@@ -238,6 +238,9 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font:300 24px Jost,sans-serif;color:var(--champ)}
 details[open] summary::after{content:"−"}
 details p{color:var(--soft);font-size:16px;padding-bottom:10px}
+.ingr{font-size:14px!important;line-height:1.6}
+.ingr b{color:var(--ink);font-weight:500}
+.ingr-link{color:var(--ink);white-space:nowrap}
 
 /* modal */
 dialog{border:0;background:var(--ivory);color:var(--ink);padding:0;width:min(520px,calc(100% - 32px))}
@@ -409,7 +412,7 @@ header .brand sup{font-size:.32em;vertical-align:top;position:relative;top:.25em
     <div class="wrap">
       <div class="head reveal">
         <div><p class="label">The Collection</p><h2>3 Shades. 1 Attitude.</h2></div>
-        <p class="lede"><em>The verdict is in. Three exhibits. That’s all you need.</em> A plush, high-shine peptide lip treatment for lips that behave badly. Coming soon to the USA.</p>
+        <p class="lede"><em>The verdict is in. Three exhibits. That’s all you need.</em> A plush, high-shine peptide lip treatment for lips that behave badly. Coming soon to the USA. <a href="#ingredients" class="ingr-link">Full ingredients</a></p>
       </div>
       <div class="row" id="row"></div>
     </div>
@@ -470,7 +473,8 @@ header .brand sup{font-size:.32em;vertical-align:top;position:relative;top:.25em
       <h2>Questions</h2>
       <details><summary>When do you launch?</summary><p>Soon, starting in the United States. List members hear first and shop first.</p></details>
       <details><summary>Can I pre-order?</summary><p>Not yet. Join the waitlist: the Full Case goes to the list first, and the first batch is very limited.</p></details>
-      <details><summary>What is a peptide lip treatment?</summary><p>A plush, high-shine lip treatment with peptides in the formula, with the shine of a gloss. Full ingredient lists will be on each product page at launch.</p></details>
+      <details><summary>What is a peptide lip treatment?</summary><p>A plush, high-shine lip treatment with peptides in the formula, with the shine of a gloss. See “What’s in it?” below for the full ingredient list.</p></details>
+      <details id="ingredients"><summary>What’s in it?</summary><p>The peptide is Palmitoyl Tripeptide-1, cushioned by shea butter, babassu oil and cupuaçu butter, with vitamin E (tocopherol) and a vitamin C ester (tetrahexyldecyl ascorbate).</p><p class="ingr"><b>Ingredients:</b> Hydrogenated Polyisobutene, Diisostearyl Malate, Butyrospermum Parkii (Shea) Butter, Polybutene, Microcrystalline Wax (Cera Microcristallina), Synthetic Beeswax, Synthetic Wax, Octyldodecanol, Polyglyceryl-2 Triisostearate, Hydrogenated Poly(C6-14 Olefin), Dimer Dilinoleyl Dimer Dilinoleate, Glyceryl Behenate/Eicosadioate, Triethyl Citrate, Tocopherol, Tocopheryl Acetate, Tetrahexyldecyl Ascorbate, Palmitoyl Tripeptide-1, Orbignya Oleifera Seed Oil*, Theobroma Grandiflorum Seed Butter, Lactic Acid, Tribehenin, Stevioside, Ethylhexyl Palmitate, Sorbitan Isostearate, Synthetic Fluorphlogopite, Disteardimonium Hectorite, O-Cymen-5-Ol, Fragrance (Parfum), Camphor.</p><p class="ingr"><b>May contain (+/−):</b> Titanium Dioxide (CI 77891), Red 7 (CI 15850), Yellow 5 Lake (CI 19140), Blue 1 Lake (CI 42090). Colourants vary by shade.</p><p class="ingr">* Certified organic ingredient.</p><p>Questions about a specific ingredient? Email <a href="mailto:mia@bitchinlaw.com">mia@bitchinlaw.com</a>.</p></details>
       <details><summary>Where do you ship?</summary><p>The United States first. Tell us where you are when you join the list.</p></details>
       <details><summary>Who is the CEO?</summary><p>Mia, our resident chihuahua. Poised, slightly judgmental, never wrong. You’ll find her in the leather jacket.</p></details>
     </div>
@@ -593,6 +597,7 @@ header .brand sup{font-size:.32em;vertical-align:top;position:relative;top:.25em
     df.querySelector('.msg').textContent='';
     if(dlg.showModal)dlg.showModal();else location.hash='list';
   };
+  document.addEventListener('click',e=>{const ia=e.target.closest('a[href="#ingredients"]');if(ia){const d=document.getElementById('ingredients');if(d)d.open=true}});
   document.addEventListener('click',e=>{const b=e.target.closest('[data-notify]');if(b){e.preventDefault();open(b.dataset.notify)}});
   $('dlgClose').addEventListener('click',()=>dlg.close());
   dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
