@@ -270,15 +270,12 @@ footer a:hover{color:#ece5d9}
 .swipe{display:none}
 .tones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,22px)}
 .tones figure{margin:0;background:var(--bone);border-radius:3px;overflow:hidden}
-.tones img{width:100%;aspect-ratio:300/530;object-fit:cover;display:block;
-  -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 12%,#000 88%,transparent 100%),linear-gradient(to right,transparent 0,#000 9%,#000 91%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(to bottom,transparent 0,#000 12%,#000 88%,transparent 100%),linear-gradient(to right,transparent 0,#000 9%,#000 91%,transparent 100%);mask-composite:intersect}
+.tones img{width:100%;aspect-ratio:280/530;object-fit:cover;display:block}
 .tones figcaption{font:400 13px/1 Jost,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--soft);text-align:center;padding:14px 0 16px}
-.tone-key{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center;margin:18px 0 6px;font:400 15px "Bodoni Moda",serif;max-width:none}
-.tone-key span{display:inline-flex;gap:8px;align-items:center}
-.tone-key .dot{width:14px;height:14px;display:inline-block}
-.tone-key em{font:300 14px Jost,sans-serif;color:var(--soft)}
 .legend li{align-items:start}
 .legend .dot{margin-top:4px}
+.legend .gl{width:26px;height:auto;align-self:center}
+.legend .pos{display:block;font:400 11px/1 Jost,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--champ);margin-bottom:6px}
 .banner-meta{gap:12px 24px}
 .ceo-note{text-align:left}
 @media(max-width:760px){
@@ -386,13 +383,12 @@ footer a:hover{color:#ece5d9}
         <p class="lede">Glass-like shine with a fine pearl shimmer, shown from fair to deep.</p>
       </div>
       <div class="tones reveal">
-        <figure><img src="img/arm_fair.jpg" alt="Plum, Rose and Clear swatched on fair skin" width="290" height="530" loading="lazy"><figcaption>Fair</figcaption></figure>
-        <figure><img src="img/arm_medium.jpg" alt="Plum, Rose and Clear swatched on medium skin" width="300" height="530" loading="lazy"><figcaption>Medium</figcaption></figure>
-        <figure><img src="img/arm_tan.jpg" alt="Plum, Rose and Clear swatched on tan skin" width="300" height="530" loading="lazy"><figcaption>Tan</figcaption></figure>
-        <figure><img src="img/arm_deep.jpg" alt="Plum, Rose and Clear swatched on deep skin" width="300" height="530" loading="lazy"><figcaption>Deep</figcaption></figure>
+        <figure><img src="img/arm_fair.jpg" alt="Clear, Rose and Plum swatched on fair skin" width="270" height="530" loading="lazy"><figcaption>Fair</figcaption></figure>
+        <figure><img src="img/arm_medium.jpg" alt="Clear, Rose and Plum swatched on medium skin" width="280" height="530" loading="lazy"><figcaption>Medium</figcaption></figure>
+        <figure><img src="img/arm_tan.jpg" alt="Clear, Rose and Plum swatched on tan skin" width="280" height="530" loading="lazy"><figcaption>Tan</figcaption></figure>
+        <figure><img src="img/arm_deep.jpg" alt="Clear, Rose and Plum swatched on deep skin" width="280" height="530" loading="lazy"><figcaption>Deep</figcaption></figure>
       </div>
-      <p class="tone-key"><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)"></i>Clear</span><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)"></i>Rose</span><span><i class="dot" style="background:radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)"></i>Plum</span><em>top to bottom on every arm</em></p>
-      <div class="sk-row reveal"><ul class="legend" id="legend"></ul><a class="btn" href="#list">Join the waitlist</a></div>
+            <div class="sk-row reveal"><ul class="legend" id="legend"></ul><a class="btn" href="#list">Join the waitlist</a></div>
     </div>
   </section>
 
@@ -533,7 +529,8 @@ footer a:hover{color:#ece5d9}
   $('shadeBtns').innerHTML=SHADES.map(s=>`<button type="button" data-id="${s.id}"><span class="dot" style="background:${s.dot}"></span>${esc(s.name)}</button>`).join('');
   $('shadeBtns').addEventListener('click',e=>{const b=e.target.closest('button');if(b){shade=SHADES.find(s=>s.id===b.dataset.id);drawLips()}});
   drawLips();
-  $('legend').innerHTML=SHADES.map(s=>`<li><span class="dot" style="background:${s.dot}"></span><div><b>${esc(s.name)}</b><span class="t">${esc(s.desc)}</span></div></li>`).join('');
+  const ARM_ORDER=[['c','Top'],['a','Middle'],['b','Bottom']];
+  $('legend').innerHTML=ARM_ORDER.map(([id,pos])=>{const s=SHADES.find(x=>x.id===id);return `<li><img class="gl" src="img/gloss_${s.name.toLowerCase()}.png" alt="" width="26" height="120"><div><span class="pos">${pos} on the arm</span><b>${esc(s.name)}</b><span class="t">${esc(s.desc)}</span></div></li>`}).join('');
 
   // list + footer
   const ALL=[...SHADES,BOX];
