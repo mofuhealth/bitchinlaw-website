@@ -412,7 +412,7 @@ footer a:hover{color:#ece5d9}
         <div><p class="label">On the lips</p><h2 id="shName">Rose</h2></div>
         <div class="sw" id="shadeBtns" role="group" aria-label="Shade"></div>
       </div>
-      <figure class="banner reveal"><img id="lipImg" src="img/lips_rose.jpg" alt="" width="1600" height="800"></figure>
+      <figure class="banner reveal"><img id="lipImg" src="img/lips_rose.jpg?v=2" alt="" width="1600" height="800"></figure>
       <div class="banner-meta reveal"><span class="shade-ex" id="shEx"></span><p class="lede" id="shDesc"></p></div>
     </div>
   </section>
@@ -421,13 +421,13 @@ footer a:hover{color:#ece5d9}
     <div class="wrap">
       <div class="head reveal">
         <div><p class="label">Swatched on skin</p><h2>Every shade, every skin tone.</h2></div>
-        <p class="lede">Glass-like shine with a fine pearl shimmer, shown from fair to deep.</p>
+        <p class="lede">A glass-like, high-shine finish, shown from fair to deep.</p>
       </div>
       <div class="tones reveal">
-        <figure><img src="img/arm_fair.jpg" alt="Clear, Rose and Plum swatched on fair skin" width="270" height="530" loading="lazy"><figcaption>Fair</figcaption></figure>
-        <figure><img src="img/arm_medium.jpg" alt="Clear, Rose and Plum swatched on medium skin" width="280" height="530" loading="lazy"><figcaption>Medium</figcaption></figure>
-        <figure><img src="img/arm_tan.jpg" alt="Clear, Rose and Plum swatched on tan skin" width="280" height="530" loading="lazy"><figcaption>Tan</figcaption></figure>
-        <figure><img src="img/arm_deep.jpg" alt="Clear, Rose and Plum swatched on deep skin" width="280" height="530" loading="lazy"><figcaption>Deep</figcaption></figure>
+        <figure><img src="img/arm_fair.jpg?v=2" alt="Clear, Rose and Plum swatched on fair skin" width="270" height="530" loading="lazy"><figcaption>Fair</figcaption></figure>
+        <figure><img src="img/arm_medium.jpg?v=2" alt="Clear, Rose and Plum swatched on medium skin" width="280" height="530" loading="lazy"><figcaption>Medium</figcaption></figure>
+        <figure><img src="img/arm_tan.jpg?v=2" alt="Clear, Rose and Plum swatched on tan skin" width="280" height="530" loading="lazy"><figcaption>Tan</figcaption></figure>
+        <figure><img src="img/arm_deep.jpg?v=2" alt="Clear, Rose and Plum swatched on deep skin" width="280" height="530" loading="lazy"><figcaption>Deep</figcaption></figure>
       </div>
             <div class="sk-row reveal"><ul class="legend" id="legend"></ul><a class="btn" href="#list">Join the waitlist</a></div>
     </div>
@@ -444,7 +444,7 @@ footer a:hover{color:#ece5d9}
         <ol class="steps">
           <li><i>I.</i><span><b>Opening statement.</b> Begin with clean, bare lips.</span></li>
           <li><i>II.</i><span><b>Present the evidence.</b> Exhibit A alone, or one swipe of B or C, centre outward.</span></li>
-          <li><i>III.</i><span><b>Call the star witness.</b> Exhibit A over B or C for extra blue-pearl shine.</span></li>
+          <li><i>III.</i><span><b>Call the star witness.</b> Exhibit A over B or C for extra shine.</span></li>
           <li><i>IV.</i><span><b>Objection sustained.</b> Reapply whenever someone disagrees.</span></li>
         </ol>
         <button class="btn" type="button" data-notify="box">Notify me about the case</button>
@@ -525,9 +525,9 @@ footer a:hover{color:#ece5d9}
   const WAITLIST_ENDPOINT = 'https://formsubmit.co/ajax/mia@bitchinlaw.com';
 
   const SHADES=[
-    {id:'b',name:'Plum',ex:'Exhibit C · The bold one',desc:'The bold evening statement. Deep wine-plum with fine shimmer.',img:'img/tube_berry_v6.jpg',dot:'radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)',tint:'#6e1d36',alpha:.86,pearl:'#e7a3bb',deep:true},
-    {id:'a',name:'Rose',ex:'Exhibit B · The romantic one',desc:'The flattering, romantic flush. Soft, shimmering rose.',img:'img/tube_pink_v6.jpg',dot:'radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)',tint:'#c66f7a',alpha:.72,pearl:'#ffd9df',deep:false},
-    {id:'c',name:'Clear',ex:'Exhibit A · The everyday one',desc:'Your lips, but better. Universal crystal shine with a blue-pearl shift.',img:'img/tube_clear_v6.jpg',dot:'radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)',tint:'#dfe9f5',alpha:.18,pearl:'#cfe0ff',deep:false}
+    {id:'b',name:'Plum',ex:'Exhibit C · The bold one',desc:'The bold evening statement. Deep wine-plum with a glassy shine.',img:'img/tube_berry_v6.jpg',dot:'radial-gradient(circle at 35% 30%,#b86179,#74203a 55%,#45101f)',tint:'#6e1d36',alpha:.86,pearl:'#e7a3bb',deep:true},
+    {id:'a',name:'Rose',ex:'Exhibit B · The romantic one',desc:'The flattering, romantic flush. Soft, glossy rose.',img:'img/tube_pink_v6.jpg',dot:'radial-gradient(circle at 35% 30%,#f3c2c6,#c9787f 55%,#9c4f58)',tint:'#c66f7a',alpha:.72,pearl:'#ffd9df',deep:false},
+    {id:'c',name:'Clear',ex:'Exhibit A · The everyday one',desc:'Your lips, but better. Universal crystal-clear shine.',img:'img/tube_clear_v6.jpg',dot:'radial-gradient(circle at 35% 30%,#ffffff,#e3ebf3 55%,#b9c8d8)',tint:'#dfe9f5',alpha:.18,pearl:'#cfe0ff',deep:false}
   ];
   // Launch switch per shade: set status to 'backorder' or 'soldout' when stock runs out.
   const STATUS={b:'soon',a:'soon',c:'soon',box:'soon'};
@@ -564,7 +564,7 @@ footer a:hover{color:#ece5d9}
   SHADES.forEach(s=>{const i=new Image();i.src=`img/lips_${KEY[s.id]}.jpg`});
   const drawLips=()=>{
     const im=$('lipImg');im.style.opacity=.25;im.onload=()=>{im.style.opacity=1};
-    im.src=`img/lips_${KEY[shade.id]}.jpg`;im.alt=`${shade.name} Peptide Lip Treatment worn on four skin tones`;
+    im.src=`img/lips_${KEY[shade.id]}.jpg?v=2`;im.alt=`${shade.name} Peptide Lip Treatment worn on four skin tones`;
     $('shName').textContent=shade.name;$('shEx').textContent=shade.ex;$('shDesc').textContent=shade.desc;
     document.querySelectorAll('#shadeBtns button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.id===shade.id)));
   };
