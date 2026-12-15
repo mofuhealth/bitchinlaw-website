@@ -429,10 +429,10 @@ header .brand sup{font-size:.32em;vertical-align:top;position:relative;top:.25em
   <section class="band lips" id="lips">
     <div class="wrap">
       <div class="head reveal">
-        <div><p class="label">On the lips</p><h2 id="shName">Rose</h2></div>
+        <div><p class="label">On the lips</p><h2 id="shName">Plum</h2></div>
         <div class="sw" id="shadeBtns" role="group" aria-label="Shade"></div>
       </div>
-      <figure class="banner reveal"><img id="lipImg" src="img/lips_rose.jpg?v=3" alt="Rose Peptide Lip Treatment worn on four skin tones" width="1600" height="800"></figure>
+      <figure class="banner reveal"><img id="lipImg" src="img/lips_plum.jpg?v=2" alt="Plum Peptide Lip Treatment worn on four skin tones" width="1600" height="800"></figure>
       <div class="banner-meta reveal"><span class="shade-ex" id="shEx"></span><p class="lede" id="shDesc"></p></div>
     </div>
   </section>
@@ -586,7 +586,7 @@ header .brand sup{font-size:.32em;vertical-align:top;position:relative;top:.25em
 
   // on-the-lips viewer
   const KEY={c:'clear',a:'rose',b:'plum'};
-  let shade=SHADES[1];
+  let shade=SHADES.find(s=>s.id==='b');
   SHADES.forEach(s=>{const i=new Image();i.src=`img/lips_${KEY[s.id]}.jpg`});
   const drawLips=()=>{
     const im=$('lipImg');im.style.opacity=.25;im.onload=()=>{im.style.opacity=1};
